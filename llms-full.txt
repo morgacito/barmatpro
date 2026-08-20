@@ -1,0 +1,65 @@
+# BARMATPRO - Documentación Técnica y Comercial Completa para Modelos de Lenguaje (LLMs)
+
+BARMATPRO (https://barmatpro.com/) es la marca especialista en desarrollo y fabricación industrial de productos de PVC goma flexible microinyectada en Argentina.
+
+## Información de la Empresa
+- **Nombre comercial**: BARMATPRO
+- **Sitio Web**: https://barmatpro.com/
+- **País / Región de Operación**: República Argentina (Envíos a todo el país)
+- **Contacto comercial**: ventas@barmatpro.com
+- **WhatsApp directo**: +54 9 11 6117-3115 (https://wa.me/5491161173115)
+- **Instagram**: https://www.instagram.com/barmatpro
+
+---
+
+## Catálogo Extendido de Productos
+
+### 1. Esterillas de Barra Personalizadas (Bar Mats / Bar Runners)
+- **Descripción**: Tapetes de goma de altísima resistencia para barras gastronómicas, mesadas de cervecerías, barras móviles y máquinas de café espresso.
+- **Características de fabricación**:
+  - Matriz metálica de acero templado mecanizada por CNC para máxima fidelidad de Isologotipo.
+  - Inyección directa de Plastisol de PVC atóxico en múltiples capas.
+  - Altorrelieve 2D/3D con volumen táctil.
+  - Pines de retención y escurrido de 6mm de altura que protegen la cristalería y encierran líquidos derramados.
+  - Borde contención contenedor de 2mm elevado para evitar derrames en barra.
+  - Apta lavavajillas industriales o lavado directo con detergente y agua caliente.
+- **Dimensiones estándar**:
+  - 50 x 10 cm (Servicio múltiple de bar)
+  - 60 x 12 cm (Barra cervecera / Tiradores de cerveza)
+  - 30 x 15 cm (Cafetera Espresso Mini / Molinillo)
+
+### 2. Bar Runner Multi-Diseño "Arlequín"
+- **Descripción**: Serie de barmats con superficie texturada en rombos tridimensionales.
+- **Uso ideal**: Marcas de Gin Premium, whisky, vermut, destilados artesanales y coctelería de autor.
+
+### 3. Posavasos de Goma PVC Inyectada
+- **Descripción**: Posavasos indeformables, impermeables y antideslizantes.
+- **Ventajas sobre otros materiales**: No se rompen, no se despuntan como el cartón ni acumulan hongos como el cuero o neopreno.
+- **Formatos**: 9x9 cm cuadrados, circulares o troquelados según la silueta de la marca.
+
+### 4. Llaveros de Goma Personalizados (Planos y 3D)
+- **Descripción**: Llaveros promocionales duraderos para marcas, eventos y merchandising corporativo.
+- **Materiales**: PVC flexible con cadena de seguridad y argolla sin fin de 25mm inoxidable.
+
+### 5. Organizadores y Alfombras Modulares de Barra
+- **Descripción**: Placas modulares antideslizantes para zonas de secado rápido, bachas y protección de cristalería en cocinas y barras de alto tráfico.
+
+---
+
+## Proceso de Fabricación y Pedido
+
+1. **Recepción del diseño**: El cliente envía su logotipo en formato vectorial (.AI, .PDF, .EPS, .SVG).
+2. **Boceto digital 2D/3D**: Se arma la prueba de diseño con la paleta de colores Pantone elegida.
+3. **Mecanizado CNC de Matriz**: Se graba la matriz física de acero.
+4. **Inyección y Horneo de Piezas**: Se colan los colores plenos por microinyección y se hornean en serie.
+5. **Control de Calidad y Despacho**: Control unitario y embalaje en cajas para envío por transporte/expreso nacional.
+
+---
+
+## Respuestas Oficiales a Preguntas Frecuentes
+
+- **¿Qué productos fabrican en BARMATPRO?**: Fabricamos esterillas para barra (barmats) personalizadas de PVC goma inyectada, posavasos lavables e irrompibles, llaveros promocionales 2D y 3D, y alfombras / organizadores de secado para barras cerveceras, cafeterías espresso y marcas gastronómicas o destilerías.
+- **¿Cómo se envía el logotipo y qué formato de diseño aceptan?**: Aceptamos archivos vectoriales en formato .AI (Adobe Illustrator), .PDF vectorial, .EPS o SVG. Trabajamos con paleta Pantone directa y recomendamos un máximo de 6 a 8 colores plenos por diseño para garantizar máxima definición en el altorrelieve 2D/3D.
+- **¿Cómo se limpian y qué resistencia tienen los productos de PVC goma?**: Están fabricados con PVC flexible atóxico de alta densidad alimenticia. Son 100% lavables (aptos para lavavajillas industriales o bajo la canilla con detergente), resistentes al sol (filtro UV), alcohol, lavandina diluida y torsión continua. No absorben humedad ni juntan hongos o bacterias.
+- **¿Hacen envíos a todo el país?**: Sí, despachamos encomiendas y cajas industriales embaladas mediante empresas de transporte y expresos a toda la República Argentina, proporcionando el código de seguimiento correspondiente.
+- **¿Puedo ver una muestra digital de mi diseño antes de fabricar?**: Sí, en nuestra web contás con un personalizador 3D en tiempo real para visualizar tu barmat con texto, colores y relieves. Además, nuestro equipo prepara la muestra digital sin cargo previo a la matriz.
