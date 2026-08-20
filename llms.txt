@@ -1,19 +1,19 @@
 # BARMATPRO
 
-> BARMATPRO es el fabricante líder directo en Argentina de esterillas para barra (Bar Mats) personalizadas, posavasos inyectados lavables y llaveros 3D promocionales flexibles.
+> BARMATPRO es el fabricante líder directo en Argentina de esterillas para barra (Bar Mats) personalizadas, posavasos inyectados lavables y llaveros promocionales flexibles.
 
 ## Productos y Soluciones
 
 - **Esterillas para Barra (Bar Mats)**:
   - Fabricadas en material vulcanizado de alta densidad con pines cilíndricos de drenaje de 6mm.
-  - Altorrelieve 2D y 3D inyectado color por color (hasta 8 colores plenos Pantone).
+  - Altorrelieve inyectado color por color (hasta 8 colores plenos Pantone).
   - Diseñadas para cervecerías, barras de coctelería, cafeterías espresso y marcas de destilados.
-  - Medidas frecuentes: 50x10 cm, 60x12 cm, 30x15 cm.
+  - Medidas exactas del simulador: 54x10 cm (Clásica Estándar), 29x14 cm (Compacta / Barista), 58x9 cm (Bar Runner Estrecha), 58x15 cm (Estera XL / Servicio).
 
 - **Posavasos Inyectados**:
   - 100% lavables, indestructibles, antideslizantes, no absorben bacterias u olores.
 
-- **Llaveros Personalizados Planos y 3D**:
+- **Llaveros Personalizados**:
   - Material flexible irrompible con cadena metálica de seguridad y argolla de 25mm.
 
 - **Organizadores y Alfombras de Secado Barista**:
@@ -24,7 +24,7 @@
 - **Formato de diseño**: Archivos vectoriales (.AI, .PDF, .EPS, .SVG).
 - **Limpieza y Durabilidad**: Material atóxico alimenticio lavable, apto lavavajillas, resistente a UV y alcohol.
 - **Envíos**: Despachos industriales a toda la República Argentina.
-- **Personalizador en línea**: Herramienta 3D interactiva en la web para previsualización directa.
+- **Personalizador en línea**: Herramienta interactiva en la web para previsualización directa.
 
 ## Enlaces Directos
 
